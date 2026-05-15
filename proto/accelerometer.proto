@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+package accel;
+
+service AccelerometerService {
+  rpc StreamAccelData(stream AccelPacket) returns (stream AccelModule);
+}
+
+message AccelPacket {
+  int64 timestamp = 1;
+  float x = 2;
+  float y = 3;
+  float z = 4;
+  int32 version = 5;
+}
+
+message AccelModule {
+  int64 timestamp = 1;
+  float module = 2;
+  int32 version = 3;
+}

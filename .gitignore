@@ -1,0 +1,7 @@
+build/
+cmake-build-*/
+demo_logs/
+certs/
+accel_module.log
+.idea/
+.DS_Store
